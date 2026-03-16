@@ -14,6 +14,6 @@
   6. `git branch -M main`
   7. `git push origin main`
 ---
-here we are! now you have set your first repo!
+here we are! now you have set your first repo! 
 
 **NOTES:YOU HAVE TO INSTALL GIT FIRST.**
